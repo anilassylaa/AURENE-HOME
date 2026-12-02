@@ -1,73 +1,87 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Bedroom | Aurene Home</title>
-
+    <meta name="description" content="Log in to your Aurene Home account.">
+    <title>Log In | Aurene Home</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
-
 <body>
-
     <header>
+        <p class="announcement">COMPLIMENTARY DELIVERY ON ORDERS OVER €80</p>
 
         <h1>AURENE HOME</h1>
-
-        <p><i>Elegance in every detail.</i></p>
-
-        <nav>
-
-            <a href="index.html">Home</a>
-
-            <a href="bedroom.html">Bedroom</a>
-
-            <a href="living.html">Living Room</a>
-
-            <a href="login.html">Login</a>
-
-            <a href="register.html">Register</a>
-
-        </nav>
-
+        <h2>THE ART OF LIVING</h2>
     </header>
 
-    <main>
+    <main class="auth-main">
+        <aside class="auth-aside">
+            <h2>Your home,<br>your kind of <em>comfort.</em></h2>
+        </aside>
 
-        <section class="login">
-            <h2> Welcome back!</h2>
-            <p>Log in to your AURENE HOME account.</p>
-            <form>
+        <section class="auth-panel" aria-labelledby="login-title">
+            <p class="auth-kicker">YOUR ACCOUNT</p>
+            <h2 id="login-title">Welcome back</h2>
+            <p class="auth-intro">
+                Log in to view your orders and saved pieces.
+            </p>
 
-                <label>Email Address</label>
-                <input type="email" 
-                placeholder="Enter your email" required>
-                <label>Password</label>
-                <input type="password" 
-                placeholder="Enter your password" required>
-                <button type="submit">Log In</button>
+            <form class="auth-form" action="#" method="get">
+                <label for="login-email">Email address</label>
+                <input
+                    id="login-email"
+                    name="email"
+                    type="email"
+                    placeholder="name@example.com"
+                    autocomplete="email"
+                    required
+                >
+
+                <div class="auth-label-row">
+                    <label for="login-password">Password</label>
+                </div>
+            
+                <input
+                    id="login-password"
+                    name="password"
+                    type="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+
+                <label class="auth-checkbox">
+                    <input type="checkbox" name="remember">
+                    <span>Keep me signed in</span>
+                </label>
+
+                <button class="auth-submit" type="submit">
+                    Log in <span>→</span>
+                <p class="forgot-link"><a href="forgot-password.">Forgot your password?</a></p>
+                </button>
+                <p class="forgot-link"><a href="forgot-password.html">Forgot your password?</a></p>
             </form>
-<p>Don't have an account? <a href="register.html">Register here</a>
-</p>
-        </section>
 
+            <p class="auth-switch">
+                New to Aurene Home?
+                <a href="register.html">Create an account</a>
+            </p>
+        </section>
     </main>
 
     <footer>
+        <p>AURENE HOME</p>
+        <p>Timeless pieces for everyday living.</p>
 
-        <p>&copy; 2026 Aurene Home. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <a href="destinations.html">Shop the collection</a>
+            <a href="guide.html">About Aurene</a>
+            <a href="register.html">Create an account</a>
+        </nav>
 
+        <p class="copyright">© 2026 Aurene Home</p>
     </footer>
-
-    <script src="script.js"></script>
-
 </body>
-
 </html>
-
