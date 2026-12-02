@@ -346,3 +346,61 @@ auth-panel form {
     color: white;
     border: none;
 }
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-button,
+.contact-button {
+    display: inline-block;
+    padding: 15px 28px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.hero-button {
+    background-color: #174b3a;
+    color: #ffffff;
+    border: 1px solid #174b3a;
+}
+
+.hero-button:hover {
+    background-color: #28644f;
+}
+
+.contact-button {
+    background-color: transparent;
+    color: #174b3a;
+    border: 1px solid #174b3a;
+}
+
+.contact-button:hover {
+    background-color: #174b3a;
+    color: #ffffff;
+}
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-button,
+.contact-button {
+    display: flex;
+    padding: 12px 22px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+}
+
