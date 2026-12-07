@@ -1,91 +1,104 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Bedroom | Aurene Home</title>
-
+    <title>Register | Aurene Home</title>
     <link rel="stylesheet" href="style.css">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-    <header>
+    <header class="site-header">
+        <a href="index.html" class="logo">AURENE <span>HOME</span></a>
 
-        <h1>AURENE HOME</h1>
-
-
-        <nav>
-
+        <nav class="main-nav">
             <a href="index.html">Home</a>
-
             <a href="bedroom.html">Bedroom</a>
-
             <a href="living.html">Living Room</a>
-
             <a href="login.html">Login</a>
-
-            <a href="register.html">Register</a>
-
+            <a href="register.html" class="active">Register</a>
         </nav>
-
     </header>
 
-    <main>
+    <main class="register-page">
+        <section class="register-card">
+            <div class="register-heading">
+                <span class="eyebrow">WELCOME TO AURENE HOME</span>
+                <h1>Create your account</h1>
+                <p>Join us and discover furniture designed for the way you live.</p>
+            </div>
 
-        <section class = "register">
-            <h2>Register</h2>
-            <form>
-                <label=>Name:</label>
-                <input type="text" 
-                placeholder="Enter your full name" required>
+            <form class="register-form" action="#" method="post">
 
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required>
+                </div>
 
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required>
+                </div>
 
-                <label="email">Email Address:</label>
-                <input type="email" 
-                placeholder="Enter your email address" required>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Create a password"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required>
+                </div>
 
-                <label"password">Password:</label>
-                <input type="password" 
-                placeholder="Create a password" requqired>
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm_password"
+                        placeholder="Confirm your password"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required>
+                </div>
 
-                <label="Confirm Password" </label>
-                <input type="password"
-                placeholder="Confirm your password" requqired>
-                    <button type="submit">Create Account</button>
-                </form>
+                <div class="terms-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the Terms & Conditions</label>
+                </div>
 
-                <p>Already have an account? <a href="login.html">Log in here</a>
-                </p>
+                <button type="submit" class="register-button">CREATE ACCOUNT</button>
 
-                    
-                </requqired>
-
-                <button type="submit">Register</button>
             </form>
-        </section>
 
-            
+            <p class="login-prompt">
+                Already have an account?
+                <a href="login.html">Log in here</a>
+            </p>
         </section>
-
     </main>
 
-    <footer>
-
+    <footer class="site-footer">
         <p>&copy; 2026 Aurene Home. All rights reserved.</p>
-
     </footer>
 
     <script src="script.js"></script>
-
 </body>
-
 </html>
-
