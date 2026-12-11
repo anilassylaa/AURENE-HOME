@@ -10,7 +10,6 @@ body {
     color: #263c32;
 }
 
-/* HEADER */
 
 header {
     background-color: #173d32;
@@ -42,8 +41,6 @@ nav a:hover {
     color: #c9a878;
 }
 
-/* BEDROOM SECTION */
-
 main {
     padding: 60px 40px;
 }
@@ -64,8 +61,6 @@ section p {
     margin-bottom: 45px;
 }
 
-/* GALLERY */
-
 .gallery {
     display: flex;
     justify-content: center;
@@ -84,8 +79,6 @@ section p {
 .gallery img:hover {
     transform: scale(1.04);
 }
-
-/* BEDROOM INFO */
 
 .bedroom-info {
     background-color: #e9e0d2;
@@ -119,8 +112,6 @@ section p {
     background-color: #c09b6b;
 }
 
-/* FOOTER */
-
 footer {
     background-color: #173d32;
     color: #f5f0e8;
@@ -128,8 +119,6 @@ footer {
     padding: 25px;
     margin-top: 50px;
 }
-
-/* RESPONSIVE */
 
 @media (max-width: 768px) {
     header {
